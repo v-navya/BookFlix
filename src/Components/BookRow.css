@@ -1,0 +1,24 @@
+.book-row-section {
+  margin-top: 50px;
+}
+
+.section-title {
+  color: white;
+  margin-bottom: 20px;
+}
+
+.book-row {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.book-row::-webkit-scrollbar {
+  height: 8px;
+}
+
+.book-row::-webkit-scrollbar-thumb {
+  background: #D4A373;
+  border-radius: 10px;
+}
